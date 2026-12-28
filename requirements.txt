@@ -1,0 +1,6 @@
+gymnasium[classic-control,toy-text]
+numpy
+torch
+matplotlib
+tqdm
+notebook
